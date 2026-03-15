@@ -30,8 +30,8 @@ body {
 }
 
 .loading__anim {
-    width: 20px;
-    height: 20px;
+    width: 30px;
+    height: 30px;
     display: inline-block;
     border: 5px solid grey;
 
